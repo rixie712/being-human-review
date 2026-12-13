@@ -1,0 +1,14 @@
+import os
+
+LINE = 'Great graphics, terrible battery life, and the tutorial never explains taxes. ★★☆☆☆'
+
+
+def main():
+    """Write the one-line entry where the judge expects it."""
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as entry:
+        entry.write(LINE)
+
+
+if __name__ == "__main__":
+    main()
